@@ -1,0 +1,109 @@
+body{
+  padding: 1rem 0;
+  margin: 0;
+  background-color: #242424;
+  height: 95svh;
+}
+
+#images-area{
+  height: 15rem;
+  width: 18rem;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.single-image-box{
+  --box-size: 7em;
+  height: var(--box-size);
+  width: var(--box-size);
+  background-color: aliceblue;
+}
+
+.single-image-box > img{
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+#game-scene{
+  background-color: white;
+  width: 30rem;
+  height: 100%;
+  margin: auto;
+  padding-top: 2px;
+}
+
+#points-box{
+  font-size: 1.2rem;
+  margin-left: 3.5rem;
+}
+
+#winning-display{
+  height: 2.5rem;
+  color: green;
+  font-size: 1.2rem;
+  text-align: center;
+  width: 15rem;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  display: none;
+}
+
+#picked-letters-area{
+  height: 5rem;
+  display: flex;
+  width: 25rem;
+  margin: 0px auto;
+  justify-content: center;
+  gap: 0px 20px;
+}
+
+#letters-area{
+  width: 25rem;
+  margin: 0px auto;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  justify-items: center;
+}
+
+#letters-area > p, .picked-letter{
+  border: 1px solid black;
+  height: 35px;
+  width: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+#continue-btn{
+  display: block;
+  margin: 10px auto;
+  border: 1px solid black;
+  height: 3rem;
+  width: 8rem;
+  display: none;
+  cursor: pointer;
+}
+
+
+#finished-game-btns-area{
+  display: flex;
+  width: 20rem;
+  margin: 10rem auto 0px auto;
+  justify-content: center;
+  display: none;
+}
+
+#finished-game-btns-area > button{
+  display: block;
+  border: 1px solid black;
+  height: 3rem;
+  width: 8rem;
+  background-color: #fff;
+  cursor: pointer;
+}

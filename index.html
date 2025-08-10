@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vite App</title>
+  </head>
+  <body>
+    <section id="game-scene">
+      <h2 id="points-box">Points: <span id="points-display">0</span></h2>
+
+      <div id="images-area">
+        <div class="single-image-box">
+          <img class="single-image" src="./src/images/quan-jing-c98AlqkdSFY-unsplash.jpg" />
+        </div>
+        <div class="single-image-box">
+          <img class="single-image" src="./src/images/quan-jing-c98AlqkdSFY-unsplash.jpg" />
+        </div>
+        <div class="single-image-box">
+          <img class="single-image" src="./src/images/quan-jing-c98AlqkdSFY-unsplash.jpg" />
+        </div>
+        <div class="single-image-box">
+          <img class="single-image" src="./src/images/quan-jing-c98AlqkdSFY-unsplash.jpg" />
+        </div>
+      </div>
+
+
+      <h2 id="winning-display">Correct</h2>
+
+      <div id="picked-letters-area">
+        <p class="picked-letter"></p>
+        <p class="picked-letter"></p>
+        <p class="picked-letter"></p>
+        <p class="picked-letter"></p>
+      </div>
+
+      <div id="letters-area">
+        <p class="random-letter" data-initialposition="0">U</p>
+        <p class="random-letter" data-initialposition="1">U</p>
+        <p class="random-letter" data-initialposition="2">U</p>
+        <p class="random-letter" data-initialposition="3">U</p>
+        <p class="random-letter" data-initialposition="4">U</p>
+        <p class="random-letter" data-initialposition="5">U</p>
+        <p class="random-letter" data-initialposition="6">U</p>
+        <p class="random-letter" data-initialposition="7">U</p>
+        <p class="random-letter" data-initialposition="8">U</p>
+        <p class="random-letter" data-initialposition="9">U</p>
+        <p class="random-letter" data-initialposition="10">U</p>
+        <p class="random-letter" data-initialposition="11">U</p>
+      </div>
+
+      <button id="continue-btn">Continue</button>
+
+      <div id="finished-game-btns-area">
+        <button id="reset-btn">Restart Game</button>
+      </div>
+    </section>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
